@@ -23,6 +23,18 @@ For a branching scene, separate four things in the draft.
 
 A child laughing on a recording establishes a voice. A captain interrupting to say “Sorry, that's a tape of my daughter” establishes a relationship and explains why the child is audible. Neither tells us where the daughter is now. If the decision turns on that risk, let the captain ask the operator to connect her to the clinic where she left the child.
 
+## Trace names along each route
+
+Keep a hash map of what the player has learned. Give each person, place, ship, faction and named event a stable key. Resolve nicknames, titles and spelling variants to that key only when the player can make the connection. Two relatives can share a surname. A station and its government can share a name.
+
+1. Start each route with the facts a new player actually sees. Read titles, speakers, dialogue, objectives, messages, choices and consequences in presentation order. Include the final scene and epilogue. A writer’s glossary, a hidden map label or an unopened file teaches the player nothing.
+2. On first mention, record the spelling, scene and line as pending. Look for enough context to identify the subject and its relevance in the same line or the next sentence of that exchange. Store the fact and its source when it lands. A repeated name alone adds no information. Check any new claim about a familiar person separately.
+3. Stop at a decision, a change of scene or the end of the exchange, whichever comes first. Flag any pending name. A deliberate mystery still needs a concrete foothold. Record the question the player can ask and verify its payoff on every route that promises an answer.
+4. Copy the map at each fork. Only carry optional knowledge along the route that supplied it. At a merge, test each incoming map or keep only facts shared by all of them. Try the shortest legal route, skipped discoveries, reversed lead orders, late returns and every ending. Record which combinations you actually exercised.
+5. Fix the earliest unsupported use with a job, relationship, location or visible action. Then rerun the routes. If automated, review unfamiliar capitalised words for new aliases and ordinary words. Remove a necessary introduction in a test fixture and confirm the check fails. Read the repaired exchange aloud to catch awkward repetition and accidental spoilers.
+
+For example, a pilot can miss the miners’ vote. A later request from “Rin” then assumes a meeting that never happened. “Shuttle pilot Rin” tells the player who is calling. “I carried the miners’ ballots. Will you take their charter to the council?” explains why this pilot has the papers. The outcome of the vote can stay a mystery until it matters.
+
 ## Check whether a choice is still possible
 
 For a secret, accusation or bargain, name the exact fact at stake. Follow it from the first witness through any automatic logs, shared databases, public notices and earlier choices. Separate what an employee heard, what their organisation recorded, what counts as proof and who has authority to release or use it. Establish any crucial access rule in the scene before asking the player to rely on it.

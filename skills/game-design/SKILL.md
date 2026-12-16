@@ -40,7 +40,7 @@ Choose timing deliberately. Immediate, legible feedback can show which action wo
 
 For narrative work, read the [storytelling guide](references/storytelling.md) for scene construction, continuity checks, a worked character arc, playtest questions, and the supporting research.
 
-Play the scene with only the evidence available on the shortest route. What can the player say happened? Who wants them to do what, and what might it cost? Which question should still bother them afterwards? When a name matters, explain what that person does and whom they work for. Show what a faction controls before asking the player to trust it.
+Play the scene with only the evidence available on the shortest route. What can the player say happened? Who wants them to do what, and what might it cost? Which question should still bother them afterwards? When a name matters, explain what that person does and whom they work for. Show what a faction controls before asking the player to trust it. For a story that unfolds across multiple scenes, [trace names along each route](references/storytelling.md#trace-names-along-each-route) through every ending.
 
 Give a character something to get from the player now and a private reason to want it. Let a tactic, a habit, or a sacrifice suggest the reason. Bring the same demand back under pressure so the player can recognise a change of heart or discover what the character refuses to give up. Let the player act on that discovery.
 
