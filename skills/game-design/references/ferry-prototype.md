@@ -1,0 +1,13 @@
+# A paper prototype for a quiet ferry game
+
+**Design question.** Can reading the tide make a short crossing feel like a small act of seamanship? The intended player enjoys unhurried observation. The moment we want is “I saw the grass lean and knew the short channel was about to get me stuck.”
+
+**Play one crossing.** Draw a fork with two channels, both leading to the same landing. The outer channel always takes two turns. The inner channel takes one with a rising tide and three with a falling tide. Draw a tide card before each crossing. The card shows grass leaning towards the landing for rising water or away for falling water. A harbour sign explains the two cues. Let the player consult it at any time. They choose a channel, then turn the card over to reveal the water level and advance a ferry token one space per turn. Both routes deliver the passenger. Try each tide during the first two crossings, then shuffle.
+
+**Challenge and payoff.** The demand is to read a cue and decide whether the shortcut is worth taking. The short channel offers a turn saved or a turn lost. If the grass is hard to distinguish, add a text description of its direction. On arrival the passenger steps onto the pier. That closes each crossing and gives the player a natural stopping point. An optional next crossing tests whether the player wants another chance to read the water.
+
+**A competing reward.** Suppose the team proposes a stamp for every use of the inner channel. Someone collecting stamps now has a reason to ignore a falling tide. Predict that the shortcut will see more traffic, including on turns when the player correctly expects a delay. That increase would be compatible with both enthusiasm for navigation and indifference to it.
+
+**Smallest comparison.** Give some players the crossing with arrival feedback alone and others the same tide sequence with the shortcut stamp. Offer the same optional extra crossing in both versions. Ask them to deliver a passenger at their own pace. Log tide, route, sign consultations, and the decision to stop or continue. After play, ask which crossing they remember and what informed their choice. Keep the routes, travel costs, and visual cues alike across versions.
+
+**How to act on the result.** If players read both tides and say they took the slow route for the stamp, drop the shortcut reward for this brief. If they can explain the cues but say saving one paper turn feels irrelevant, try a passenger who enjoys the scenic route and let the player weigh that preference against a quick arrival. If they guess because the grass direction is unclear, revise the cue and repeat the original crossing. These are prospective decisions. Real playtest observations belong alongside the build that produced them.
