@@ -6,7 +6,7 @@ Use this guide to draft a scene, trace a character across quests, or diagnose a 
 
 Write two sentences in the player's voice. Give the first enough information to act. Let the second ask the question that will pull them onwards.
 
-> If I give customs the recording, they can search every flight log, but they'll also know where the captain left her daughter. The yard can check its own records with just the ship number.
+> The station already logged the captain’s name. If I release her call, customs can link her daughter to the clinic and request patient files. The yard can trace the drive with just its serial number.
 >
 > Why is the man who charges me for every favour offering to do this one for free?
 
@@ -22,6 +22,16 @@ For a branching scene, separate four things in the draft.
 | What the player can infer | Which observation supports each plausible reading? What could they do to distinguish them? |
 
 A child laughing on a recording establishes a voice. A captain interrupting to say “Sorry, that's a tape of my daughter” establishes a relationship and explains why the child is audible. Neither tells us where the daughter is now. If the decision turns on that risk, let the captain ask the operator to connect her to the clinic where she left the child.
+
+## Check whether a choice is still possible
+
+For a secret, accusation or bargain, name the exact fact at stake. Follow it from the first witness through any automatic logs, shared databases, public notices and earlier choices. Separate what an employee heard, what their organisation recorded, what counts as proof and who has authority to release or use it. Establish any crucial access rule in the scene before asking the player to rely on it.
+
+Try the strongest objection in the player’s voice. “You work for the station. You just told me her name. How can I hide it from you?” If arrivals already logged the name, change the offer. A dispatcher might need the registered pilot’s permission to attach a private call to a disputed ID report. Show the two records and who receives each. If the clinic is already public, the sensitive fact could be the family connection.
+
+Compare each option with refusal, delay and the most revealing earlier route. What new evidence, permission or obligation changes hands? Why does this person need the player now? If the investigation is already over, adapt the stakes or retire the offer. Follow the result into dialogue, objectives, faction reactions and endings. Check both orders of optional scenes so a later decision cannot cause an earlier event.
+
+In a review, give the reachable sequence, the conflicting lines or state, and the smallest repair that preserves the intended dilemma. Distinguish a contradiction from a missing explanation or a deliberate lie supported by clues. In an implementation, replay the affected branches and check what each recipient can actually do or repeat.
 
 ## Reveal a person in pursuit of something
 

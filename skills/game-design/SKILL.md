@@ -1,6 +1,6 @@
 ---
 name: game-design
-description: Design and critique games through the player's experience. Use for concept development, core loops, difficulty tuning, reward and progression design, in-game storytelling, character arcs, dialogue, faction choices, mystery reveals, or playtests investigating what makes a game fun or a story hard to follow.
+description: Design and critique games through the player's experience. Use for concept development, core loops, difficulty tuning, reward and progression design, in-game storytelling, character arcs, dialogue, faction choices, plot holes, mystery reveals, or playtests investigating what makes a game fun or a story hard to follow.
 ---
 
 # Game design
@@ -38,13 +38,13 @@ Choose timing deliberately. Immediate, legible feedback can show which action wo
 
 ## Storytelling
 
-For narrative work, read the [storytelling guide](references/storytelling.md) for scene construction, a worked character arc, playtest questions, and the supporting research.
+For narrative work, read the [storytelling guide](references/storytelling.md) for scene construction, continuity checks, a worked character arc, playtest questions, and the supporting research.
 
 Play the scene with only the evidence available on the shortest route. What can the player say happened? Who wants them to do what, and what might it cost? Which question should still bother them afterwards? When a name matters, explain what that person does and whom they work for. Show what a faction controls before asking the player to trust it.
 
 Give a character something to get from the player now and a private reason to want it. Let a tactic, a habit, or a sacrifice suggest the reason. Bring the same demand back under pressure so the player can recognise a change of heart or discover what the character refuses to give up. Let the player act on that discovery.
 
-Check each choice against the actual outcome and each later reference against what that character could know. Try skipping the side quest and returning after a break. In a playtest, ask what the player thinks someone wanted and which detail gave them that idea. When players disagree, check whether they can point to evidence for their readings.
+Before offering a choice, check what it can still change. Trace who already knows each fact, what is on record and who can act on it. Compare each branch with doing nothing, including when the player comes back late. Check the outcome and later callbacks against the playable state. Try skipping the side quest and returning after a break. In a playtest, ask what the player thinks someone wanted and which detail gave them that idea. When players disagree, check whether they can point to evidence for their readings.
 
 ## Make the next design decision
 
